@@ -186,8 +186,7 @@ When a PDF is uploaded, the following happens in sequence:
 - [ ] Court case tracking and status updates
 - [ ] Lawyer consultation marketplace
 - [ ] Improved regional dialect understanding
-- [ ] Pagination for large document corpora in cross-case search
-- [ ] CI/CD pipeline with automated deployment
+
 
 ---
 
